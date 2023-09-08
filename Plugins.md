@@ -3,6 +3,7 @@
 * [macros][3] - Create your own macros, scripts that help you automate your routine tasks and standardize documents
 * [ocr][4] - Recognize text from pictures and screenshots and insert it into your documents with multilingual OCR
 * [photoeditor][5] - Edit images inside your documents
+* send - Send document via email
 * [thesaurus][6] - Find synonyms for selected words
 * [translator][7] - Translate the selected text into other languages
 * [youtube][8] - Easily embed YouTube videos into your documents
